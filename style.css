@@ -1,0 +1,11 @@
+*{
+    color: black
+}
+/* body{
+    background-color: rgba(167, 18, 18, 0.5);
+} */
+ body{
+    background-image: url("./images/soul.jpg");
+    background-size: contain;
+    background-position: center;
+ }
